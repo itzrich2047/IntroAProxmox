@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¡Felices fiestas!</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0F2A24;
+      color: #FBF7EE;
+      font-family: system-ui, sans-serif;
+      text-align: center;
+    }
+    .estrella {
+      color: #E9B949;
+      font-size: 3rem;
+      animation: brillo 1.5s infinite alternate;
+    }
+    .arbol {
+      width: 0;
+      height: 0;
+      margin: 0 auto;
+      border-left: 80px solid transparent;
+      border-right: 80px solid transparent;
+      border-bottom: 140px solid #2E8B57;
+    }
+    .tronco { width: 30px; height: 30px; margin: 0 auto 24px; background: #8B5A2B; }
+    h1 { color: #E9B949; font-size: 3rem; margin: 0 0 12px; }
+    p  { font-size: 1.2rem; }
+    @keyframes brillo {
+      from { opacity: 0.4; }
+      to   { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="estrella">&#9733;</div>
+    <div class="arbol"></div>
+    <div class="tronco"></div>
+    <h1>¡Felices fiestas!</h1>
+    <p>Os desea <strong>TU NOMBRE</strong>, de DAW</p>
+    <p>Servida por Nginx desde un contenedor LXC de Proxmox</p>
+  </main>
+</body>
+</html>
